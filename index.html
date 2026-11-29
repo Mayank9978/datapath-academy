@@ -3,7 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DataPath Academy</title>
+<title>DataPath Academy – Free Data Analyst Course in Hinglish (Excel, SQL, Power BI, Python)</title>
+<meta name="description" content="Free Data Analyst course in Hinglish for HR and operations professionals: Excel, SQL, Power BI, Python, statistics and AI. 34 lessons, 24-week roadmap, in-browser practice, quizzes and certificates.">
+<meta name="keywords" content="data analyst course in hindi, data analyst course hinglish, free data analytics course, excel sql power bi python course, HR analytics course, data analyst roadmap india, learn sql free, power bi dax hindi">
+<meta name="author" content="Mayank Pandey">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mayank9978.github.io/datapath-academy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DataPath Academy">
+<meta property="og:title" content="DataPath Academy – Free Data Analyst Course in Hinglish">
+<meta property="og:description" content="Excel, SQL, Power BI, Python and AI for HR and operations professionals. 24-week roadmap, practice in the browser, certificates.">
+<meta property="og:url" content="https://mayank9978.github.io/datapath-academy/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DataPath Academy – Free Data Analyst Course in Hinglish">
+<meta name="twitter:description" content="Excel, SQL, Power BI, Python and AI for HR and operations professionals.">
+<meta name="theme-color" content="#8b5cf6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%238b5cf6'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"DataPath Academy","url":"https://mayank9978.github.io/datapath-academy/","inLanguage":["en-IN","hi-IN"]},{"@type":"Course","name":"Data Analyst Career Path (Hinglish)","description":"Free course for HR and operations professionals to become Data Analysts: Excel, SQL, statistics, Power BI, Python, pandas and Generative AI, with a 24-week roadmap and in-browser practice.","url":"https://mayank9978.github.io/datapath-academy/","inLanguage":["en-IN","hi-IN"],"isAccessibleForFree":true,"educationalLevel":"Beginner to Intermediate","teaches":["Excel","SQL","Statistics","Power BI","DAX","Python","pandas","Data visualization","HR analytics"],"provider":{"@type":"Organization","name":"DataPath Academy","sameAs":"https://mayank9978.github.io/datapath-academy/"},"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"INR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online","courseWorkload":"P24W"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -782,7 +799,8 @@ function vLogin(){const nm=S.name&&S.name!=="Mayank Pandey"?S.name:(ME&&ME.name)
  <button type="button" class="go opt2" id="lCloud" ${ok?"":"disabled"}><span class="oi">🔐</span><span><b>${T("lgCloud")}</b><br><small style="opacity:.92;font-weight:500">${wait?T("lgWait"):ok?T("lgCloudS"):T("lgNoCloud")}</small></span></button>
  <div class="or">${T("lgOr")}</div>
  <button type="button" class="opt2" id="lGuest"><span class="oi">👤</span><span><b>${T("lgGuest")}</b><br><small class="mute" style="font-weight:500">${T("lgGuestS")}</small></span></button>
- <p class="note" style="margin:0">${T("lgNote")}</p></form></div></section>`}
+ <p class="note" style="margin:0">${T("lgNote")}</p></form></div></section>${vSeo()}`}
+function vSeo(){return `<section class="sec" style="max-width:980px;margin-left:auto;margin-right:auto"><h2>${HE("Free Data Analyst course — Hinglish me","Free Data Analyst course in Hinglish")}</h2><p class="lead">${HE("DataPath Academy HR aur operations professionals ke liye free course hai: "+LESSONS.length+" lessons, "+TOPICS.length+" topics, 24-week roadmap, browser me Excel / SQL / Python practice, quiz aur certificates.","DataPath Academy is a free course for HR and operations professionals: "+LESSONS.length+" lessons, "+TOPICS.length+" topics, a 24-week roadmap, in-browser Excel / SQL / Python practice, quizzes and certificates.")}</p><div class="cgrid">${COURSES.map(c=>`<div class="ctile" style="--cc:${c.c}"><div class="ico">${c.ab}</div><h3>${c.n}</h3><p>${esc(cd(c))}</p><div class="meta"><span>${c.topics.length} topics · ${c.lvl}</span></div></div>`).join("")}</div><h2 class="sec">${HE("Career path: 7 modules","Career path: 7 modules")}</h2><ol>${BOOK.map(m=>`<li style="margin:8px 0"><b>${esc(mt(m))}</b> <span class="mute">(${m.w})</span> — ${m.l.map(x=>esc(lt(x))).join(", ")}</li>`).join("")}</ol></section>`}
 function renderLogin(){document.body.classList.add("auth-off");nav("");$("#app").innerHTML=`<div class="view">${vLogin()}</div>`;window.scrollTo(0,0);lastView="login";
  $("#lf").onsubmit=e=>{e.preventDefault();doLogin(USERCAP?"cloud":"guest")};$("#lCloud").onclick=()=>doLogin("cloud");$("#lGuest").onclick=()=>doLogin("guest")}
 function doLogin(mode){const n=$("#lnm").value.trim();if(!n){$("#lnm").focus();toast(T("lgNeed"));return}S.name=n.slice(0,60);AUTH={mode,at:Date.now()};saveAuth();try{localStorage.setItem("dp_state",JSON.stringify(S))}catch(e){}
